@@ -20,3 +20,9 @@ base64 = "0.13"
 
 [[bin]]
 name = "verify-double-trouble"
+
+[[bin]]
+name = "decode_instances"
+
+[[bin]]
+name = "detailed_analysis"
